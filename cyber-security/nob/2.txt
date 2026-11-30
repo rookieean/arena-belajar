@@ -150,6 +150,98 @@
     Stored 
     
 
+    Character Escapes
+
+
+    prepared statements
+
+    command injection 
+
+    Developer tools
+
+    server side validation
+
+    cross site request forgery (CSRF)
+    GET = protokol HTTP 
+    POST 
+
+    OWASP
+    open worldwide
+
+    arbitrary code execution (ACE)
+    remote code execution (RCE)
+    buffer overflow 
+
+    reverse enginering
+    bagaimana sesuatu di buat
+
+    malware analysis
+    
+    open source software 
+
+    closed source software
+    hanya mereka yang punya akses ke sana 
+
+    app stores 
+
+    package managers
+
+    operaring system 
+
+    bug bounty
+
+    known exploited vulnerabilities 
+
+
+
+
+# Preserving privacy
+
+    
+    Web browsing history
+
+    Logs
+
+    HTTP Headers
+
+    Fingerprinting
+
+    user-agent
+
+    session cookies 
+
+    tracking cookies
+
+    tracking parameters
+
+    third party cookies 
+
+    private browsing 
+
+    supercookies
+    inject oleh pihak ketiga ke dalam http request.
+
+    DNS 
+    domain name system 
+
+    DNS over HTTPS (DoH)
+
+    DNS over TLS (DoT)
+
+    Virtual Private Network (VPN)
+
+    Tor
+    browser enkripsi 
+
+    permissions
+    do u want to allow in any operating system 
+
+    Location based services 
+    
+
+
+
+
 
 
 
