@@ -1,0 +1,37 @@
+# Connection types and their function : How Wireless Connections Work
+
+
+    CARA KERJA KONEKSI NIRKABEL
+
+    Komputer [membawa pesan biner] -> Modulasi gelombang/radio [mengubah pesan menjadi getara suara]
+    -> Pemancar/transmitter antena [mengubah sinyal listrik menjadi gelombang radio] 
+    -> Penerima antena [menangkap gelombang, menerjemahkan kembali ke sinyal digital] 
+    -> frekuensi & kanal [memisahkan frekuensi ke beberapa tempat tertentu]
+
+    Station (STA) - RF Propagation - Access point (AP)
+
+
+
+    KONSEP CARA KERJA KONEKSI NIRKABEL 
+
+    mekanisme inti yg bekerja di layar belakang
+
+    - Modulasi dan demodulasi, perangkat mengubah data biner jadi analog (gelombang radio), mengirim (modulasi)
+        di kembalikan lagi menjadi biner (demodulasi)
+
+    - frekuensi vs lebar kanal (channel width) 
+        frekuensi rendah (2,4 Ghz) membawa informasi lebih jauh dan menembus dinding, tapi padat interfensi
+        
+        frekuensi tinggi (5 Ghz/milimeter wave) bawa data lebih cepat, jarak dekat, lebih mudah terhalang dinding 
+
+    - Dupleks dan pembagian akses, perangkat harus tahu kapan harus mengirim dan menerima, agar tidak terjadi tabrakan
+
+    - Keamanan nirkabel, menggunakan autentikasi WPA2/WPA3
+
+
+
+
+
+    JENIS KONEKSI NIRKABEL 
+
+    

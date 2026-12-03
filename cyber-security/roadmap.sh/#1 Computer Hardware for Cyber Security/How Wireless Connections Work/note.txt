@@ -1,0 +1,29 @@
+# Computer Hardware for Cyber Security
+
+    Bagaimana perangkat keras menjaga dari serangan manipulasi fisik,
+
+    jika OSI Physical layer berfungsi bagaimana bit bergerak di lintasan jaringan,
+
+    - Perangkat keras (CPU, Memori, Bus I/O) Struktur gedung, pintu masuk, brankas
+    - Sistem Operasi & Aplikasi () staf bank, 
+    - Tingkat hardware (DMA, Side-Channel, Fault Injection) jalur pipa, suara kunci, mengguncang brankas 
+
+    kernel adalah program inti dari os computer yg mengatur komunikasi antar software
+
+    Strategi keamanan per komponent utama
+    - CPU, memisahkan ruang eksekusi kernel, memblokir program yg berjalan di data user (NX/DEP),
+            mrmbatasi kebocoran program spekulatif dan cache
+
+    - Modul Kriptografi, TPM/TEE. bagian yang memproses kriptografi untuk pernagkat,
+            menyimpan kunci kriptografi secara aman, membangkitkan angka acak (TRNG), mencatat bukti integritas sistem PCR
+    
+    - Firmware/UEFI, berfungsi mengontrol fungsi hardware dan menghubungkan perangkat keras dengan os/Aplikasi
+            memverifikasi digital signature, menahan downgrade ke versi lama yg rentan
+
+    - Memori & Bus I/O, membatasi akses memori langsung dari pernagkat eksternal, 
+            mengenkripsi data sensitif, meredam gangguan pada sel memori (Rowhammer/sisa data DRAM)
+
+    - penyimpanan & antar muka fisik, mengenkripsi data saat istirahat, dan mengontrol akses port/jalur ekspansi fisik.
+
+    
+
