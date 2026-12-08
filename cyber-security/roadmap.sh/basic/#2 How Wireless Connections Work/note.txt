@@ -34,4 +34,24 @@
 
     JENIS KONEKSI NIRKABEL 
 
+    - WPAN -> koneksi jarak dekat 
+        Bluetooth,keyboard, smartwatch, IoT,
+        NFC, jarak dekat 
+
+    - WLAN -> Jaringan lokal
+        Wi-Fi, jaringan rumahan, printer
+
+    - WWAN -> jangkauan luas berbasis seluler
+        seluler (4G,5G)
+
+    - LPWAN -> jarak jauh dgn daya minimal
+        IoT skala, pertanian, meteran air
+
+    - Nirkabel khusus
+        satelit, zigbee/z-wave, infrared(IR)
+
+
+    WIFI
+    
+
     

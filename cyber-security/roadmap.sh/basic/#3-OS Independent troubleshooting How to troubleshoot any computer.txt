@@ -1,0 +1,75 @@
+# OS Independent troubleshooting : How to troubleshoot any computer
+
+    sebelum OS nyala, komputer masuk ke sesi BIOS/UEFI, 
+    BIOS (basic input/output system), disini semua alat masak (CPU,RAM, dsb) di cek
+    oleh manager,
+
+    firmware atau program dasar pada motherboard komputer yang aktif pertama kali saat perangkat dinyalakan
+
+
+    ANALOGI
+
+    Komputer = restoran
+    OS = Koki utama
+
+    - daya listrik & instalasi gedung - listrik nyala? lampu mati?
+    - perangkat keras (CPU, RAM, MOTHERBOARD) - Kompor, kulkas, meja kerja, bahan
+    - BIOS/UEFI (Manajer shift) - orang yang mengecek kesiapan keseluruhan
+    - OS Independent troubleshooting - mengecek keseluruhan sebelum OS (KOKI UTAMA SIAP MASAK)
+
+
+    KENAPA INI PENTING?
+
+    - Memisahkan masalah hardware vs software
+    - mencegah salah ganti komponent atau salah install ulang,
+
+
+    URUTAN DIAGNOSTIK INDEPENDENT 
+
+    1. catu daya (power) sebagai respons
+
+        - pastikan stopkontak, kabel, berfungsi normal, perhatikan suara beep, 
+        jika tidak ada respons, fokus ke sumber daya utama terlebih dahulu
+
+    2. POST dan Firmware (BIOS/UEFI)
+
+        - saat nyala, komputer masuk ke Power-On Self-Tes, untuk memeriksa komponen dasar,
+        - masuk ke BIOS (F2, F12, Del, atau Esc) saat awal menyala,
+            jika bisa msuk bios tapi gak bisa boot OS? CPU, RAM, dan jalur tampilan dasar bekerja, 
+            sedangkan masalah bisa terletak pada urutan boot, konfigurasi penyimpanan (AHCI/RAID/NVMe), atau kerusakan sistem operasi/partisi boot.
+
+        - jika tidak bisa tampil BIOS sama sekali, Periksa koneksi kabel monitor/port video, coba reseat (lepas-pasang kembali dengan benar) modul RAM, 
+        atau periksa apakah ada indikasi kegagalan hardware/firmware.
+
+
+    3. Isolasi perangkat Keras 
+
+        - kurangi variabel, perangkat eksternal
+        - uji RAM & slot memori, menguji satu-satu
+        - periksa suhu dan kebersihan hardware 
+        - periksa storage, apakah terdeteksi di sistem BIOS? kemungkinan longgar 
+
+
+    4. pengujian menggunakan live boot/diagnostik tool 
+
+        - apakah perangkat keras komputer berjalan stabil di lingkungan bersih yang 
+          terpisah dari OS utama di drive internal.
+
+          -Jika komputer berjalan lancar dan stabil dari USB live, 
+          kemungkinan besar hardware inti sehat dan masalah terpusat pada OS atau drive internal. 
+          Jika crash atau freeze tetap terjadi di live USB, arahkan kecurigaan ke hardware atau firmware
+
+    
+
+
+
+
+    ALUR KOMPUTER MENYALA 
+    
+    tombol power ditekan -> POST -> BIOS/UEFI -> bootloader -> OS
+
+    Latih pola pikir eliminasi: Setiap kali menemukan gejala, 
+    tanyakan "Komponen mana yang sudah bekerja normal, dan komponen mana yang belum teruji?"
+
+    Kenali menu BIOS/UEFI: Biasakan membaca informasi dasar di BIOS/UEFI 
+    (versi firmware, boot priority, status storage, suhu/tegangan bila tersedia).
